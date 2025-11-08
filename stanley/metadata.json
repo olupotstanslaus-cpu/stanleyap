@@ -1,0 +1,8 @@
+{
+  "name": "Stanley",
+  "description": "A comprehensive restaurant chatbot for Stanley's Cafeteria that allows customers to order, admins to manage operations, and leverages various Gemini API features for an enhanced experience.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
